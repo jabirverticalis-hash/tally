@@ -1,0 +1,27 @@
+:root {
+  --paper: #f3f1ec;
+  --ink: #1d2a2a;
+  --muted: #5d6b6b;
+  --accent: #0f766e;
+  --bad: #b3261e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Figtree", system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+.shell { max-width: 36rem; margin: 0 auto; padding: 18vh 1.5rem 3rem; }
+h1 {
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: clamp(3.5rem, 12vw, 6rem);
+  line-height: 1;
+  margin: 0 0 1rem;
+  letter-spacing: -0.03em;
+}
+.lede { font-size: 1.25rem; color: var(--muted); margin: 0 0 2rem; }
+.status { font-weight: 600; }
+.status.online { color: var(--accent); }
+.status.offline { color: var(--bad); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
