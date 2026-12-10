@@ -26,7 +26,8 @@ h1 {
 .status.offline { color: var(--bad); }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 
-.login-box { min-height: 26rem; margin: 0 0 1.5rem; }
+.login-box { height: 40rem; margin: 0 0 1.5rem; }
+.login-box iframe { width: 100% !important; height: 100% !important; border: 0; }
 .welcome { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin: 0 0 1.5rem; }
 .welcome .status { margin: 0; }
 .btn {

@@ -1,17 +1,12 @@
 const express = require("express");
-const cors = require("cors");
 
 const app = express();
 const PORT = process.env.X_ZOHO_CATALYST_LISTEN_PORT || process.env.PORT || 9000;
 
 app.use(express.json());
-app.use(
-  cors({
-    origin: process.env.CLIENT_ORIGIN
-      ? process.env.CLIENT_ORIGIN.split(",")
-      : true,
-  })
-);
+
+// CORS headers are added by Catalyst itself (Settings > Authorized Domains),
+// so the app must not add its own or browsers see duplicate headers and block the request.
 
 app.get("/api/health", (_req, res) => {
   res.json({ ok: true, service: "tally-api", time: new Date().toISOString() });
